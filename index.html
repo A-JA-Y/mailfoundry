@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MailFoundry — Forge cold emails that actually get replies</title>
+<meta name="description" content="MailFoundry is the AI outreach platform that forges personalized, high-converting cold emails at scale — drafting, A/B subject testing, inbox warm-up and deliverability scoring in one place." />
+<meta name="theme-color" content="#0e0b09" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<meta property="og:title" content="MailFoundry — AI outreach, forged to convert" />
+<meta property="og:description" content="The AI platform that forges personalized cold emails that actually get replies." />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header">
+  <div class="wrap">
+    <nav class="nav">
+      <a href="#home" class="brand">
+        <img src="favicon.svg" alt="MailFoundry logo" />
+        <span>Mail<b>Foundry</b></span>
+      </a>
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About&nbsp;Us</a>
+        <a href="#contact">Contact&nbsp;Us</a>
+      </div>
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-ghost">Contact&nbsp;Us</a>
+        <button class="btn btn-primary" data-open-modal data-modal-title="Request a demo" data-modal-sub="Tell us a little about your team and we'll set you up with a personalized walkthrough.">Request a Demo</button>
+        <button class="nav-toggle" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy reveal">
+        <span class="eyebrow"><span class="dot"></span>AI outreach platform</span>
+        <h1>
+          <span class="line">Forge cold emails</span>
+          <span class="line grad-text">that actually</span>
+          <span class="line">get replies.</span>
+        </h1>
+        <p class="hero-sub">MailFoundry drafts, personalizes and optimizes your entire outreach — then warms your inbox and scores deliverability before you hit send.</p>
+        <div class="hero-cta">
+          <a href="https://www.producthunt.com/posts/mailfoundry" target="_blank" rel="noopener" class="btn btn-primary btn-lg">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.6 5H8v14h2.8v-4.2h2.8a4.9 4.9 0 0 0 0-9.8Zm0 7H10.8V7.8h2.8a2.1 2.1 0 0 1 0 4.2ZM12 1a11 11 0 1 0 0 22 11 11 0 0 0 0-22Zm0 20a9 9 0 1 1 0-18 9 9 0 0 1 0 18Z"/></svg>
+            View on Product Hunt
+          </a>
+          <a href="#about" class="btn btn-ghost btn-lg">About Us</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>3.4×</b><span>more replies</span></div>
+          <div class="stat"><b>12 hrs</b><span>saved / rep / week</span></div>
+          <div class="stat"><b>98%</b><span>inbox placement</span></div>
+        </div>
+      </div>
+
+      <div class="forge-visual reveal">
+        <div class="forge-card">
+          <span class="spark" style="top:18px;right:30px;animation-delay:0s"></span>
+          <span class="spark" style="top:60px;right:60px;animation-delay:1.2s"></span>
+          <span class="spark" style="bottom:40px;left:40px;animation-delay:.6s"></span>
+          <div class="fc-head">
+            <div class="fc-dots"><i></i><i></i><i></i></div>
+            <div class="fc-title">forge › campaign.draft</div>
+          </div>
+          <div class="fc-line hot w1"></div>
+          <div class="fc-line w2"></div>
+          <div class="fc-line w3"></div>
+          <div class="fc-line w2"></div>
+          <div class="fc-line w4"></div>
+          <div class="fc-meta">
+            <span class="fc-chip">tone: bold</span>
+            <span class="fc-chip">deliverability 96</span>
+            <span class="fc-chip">+3 variants</span>
+            <span class="fc-chip">warming ↑</span>
+          </div>
+        </div>
+        <a href="https://www.producthunt.com/posts/mailfoundry" target="_blank" rel="noopener" class="ph-badge">
+          <span class="ph-logo">P</span>
+          <span><b>Live on Product Hunt</b>Hunters are loving the forge</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="trust reveal">
+      <p>Trusted by outreach teams at fast-moving companies</p>
+      <div class="marquee">
+        <span>Northwind</span><span>Quanta</span><span>Loopline</span><span>Brightforge</span><span>Caldera</span><span>Pikework</span><span>Summit&nbsp;AI</span><span>Verdant</span>
+        <span>Northwind</span><span>Quanta</span><span>Loopline</span><span>Brightforge</span><span>Caldera</span><span>Pikework</span><span>Summit&nbsp;AI</span><span>Verdant</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURES ===================== -->
+<section id="features">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="dot"></span>The forge</span>
+      <h2>Everything you need to turn cold into closed.</h2>
+      <p>One platform that handles the writing, the testing and the technical plumbing that usually wrecks outreach.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature span2 reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 3 1.9 5.8H20l-4.9 3.6 1.9 5.9L12 14.7 7 18.3l1.9-5.9L4 8.8h6.1Z"/></svg></div>
+        <h3>AI email forging</h3>
+        <p>Describe who you're reaching and what you offer. MailFoundry writes a complete, personalized email in your tone — opener, value, social proof and a CTA tuned to your goal. No blank-page paralysis, ever.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v6H4zM4 14h16v6H4z"/></svg></div>
+        <h3>Subject A/B testing</h3>
+        <p>Auto-generates subject-line variants and routes traffic to the winner so your open rates climb on autopilot.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v9l5 3"/><circle cx="12" cy="12" r="9"/></svg></div>
+        <h3>Inbox warm-up</h3>
+        <p>Gradually builds your sending reputation in the background, so your campaigns land in the inbox — not in spam.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><path d="M21 12c0 5-3.5 7.5-8.5 9C7.5 19.5 4 17 4 12V6l8-3 8 3Z"/></svg></div>
+        <h3>Deliverability score</h3>
+        <p>Every draft is scanned for spam triggers, length and tone — with a live score before a single message leaves the door.</p>
+      </div>
+      <div class="feature span2 reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7l9 6 9-6"/><rect x="3" y="5" width="18" height="14" rx="2"/></svg></div>
+        <h3>Multi-step sequences &amp; reply detection</h3>
+        <p>Build follow-up sequences that pause the moment a prospect replies. MailFoundry watches your threads, stops the bots, and hands warm conversations straight to a human — so nobody gets that awkward "did you see my last email?" after they've already said yes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FUNCTIONAL DEMO ===================== -->
+<section class="demo" id="demo">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow"><span class="dot"></span>Live forge — try it</span>
+      <h2>Forge a cold email in 5 seconds.</h2>
+      <p>Fill in a few details, pick a tone, and watch MailFoundry write a ready-to-send email — right here in your browser.</p>
+    </div>
+
+    <div class="demo-shell reveal">
+      <div class="demo-controls">
+        <h3>Campaign brief</h3>
+        <p class="hint">No signup needed — this is the real engine, simulated client-side.</p>
+        <div class="field">
+          <label for="d-sender">Your name</label>
+          <input id="d-sender" type="text" placeholder="Alex Rivera" />
+        </div>
+        <div class="field">
+          <label for="d-name">Prospect's first name</label>
+          <input id="d-name" type="text" placeholder="Jordan" />
+        </div>
+        <div class="field">
+          <label for="d-company">Their company</label>
+          <input id="d-company" type="text" placeholder="Acme Corp" />
+        </div>
+        <div class="field">
+          <label for="d-offer">What you offer (one line)</label>
+          <textarea id="d-offer" placeholder="an AI tool that automates repetitive customer support"></textarea>
+        </div>
+        <div class="field">
+          <label>Tone</label>
+          <div class="tone-row">
+            <button class="tone active" data-tone="Professional">Professional</button>
+            <button class="tone" data-tone="Friendly">Friendly</button>
+            <button class="tone" data-tone="Bold">Bold</button>
+            <button class="tone" data-tone="Witty">Witty</button>
+          </div>
+        </div>
+        <div class="field">
+          <label for="d-goal">Goal of the email</label>
+          <select id="d-goal">
+            <option>Book a call</option>
+            <option>Get a reply</option>
+            <option>Start a free trial</option>
+          </select>
+        </div>
+        <button class="btn btn-primary btn-block btn-lg" id="d-forge">🔨 Forge my email</button>
+      </div>
+
+      <div class="demo-output">
+        <div class="email-bar">
+          <div class="tabs"><i></i><i></i><i></i></div>
+          <div class="from">from: you@yourcompany.com</div>
+        </div>
+        <div id="d-output">
+          <div class="email-empty">
+            <div>
+              <div class="anvil">🔥</div>
+              <p>Your forged email will appear here.<br />Fill the brief and hit <b>Forge</b>.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== HOW IT WORKS ===================== -->
+<section id="how">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="dot"></span>How it works</span>
+      <h2>From brief to inbox in three steps.</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal">
+        <div class="num">01</div>
+        <h3>Feed the forge</h3>
+        <p>Connect your inbox and give MailFoundry a short brief — who you're targeting and what you're offering.</p>
+      </div>
+      <div class="step reveal">
+        <div class="num">02</div>
+        <h3>Forge &amp; refine</h3>
+        <p>AI drafts personalized emails and subject variants, scores deliverability, and flags anything that smells like spam.</p>
+      </div>
+      <div class="step reveal">
+        <div class="num">03</div>
+        <h3>Send &amp; scale</h3>
+        <p>Launch warmed-up sequences that pause on reply, then watch responses roll into a single, tidy dashboard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRICING ===================== -->
+<section id="pricing">
+  <div class="wrap">
+    <div class="section-head center reveal">
+      <span class="eyebrow"><span class="dot"></span>Pricing</span>
+      <h2>Plans that scale with your pipeline.</h2>
+      <p>Start small, grow into it. Every plan includes the full AI forge and deliverability scoring.</p>
+    </div>
+    <div class="price-grid">
+      <div class="plan reveal">
+        <h3>Spark</h3>
+        <p class="pdesc">For solo founders testing their first outreach motion.</p>
+        <div class="price">$19<span>/mo</span></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>1 connected inbox</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>500 AI-forged emails / mo</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>Subject A/B testing</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>Deliverability scoring</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" data-open-modal data-modal-title="Get started with Spark" data-modal-sub="Drop your details and we'll set up your Spark plan and walk you through onboarding.">Choose Spark</button>
+      </div>
+
+      <div class="plan featured reveal">
+        <span class="tag">Most popular</span>
+        <h3>Foundry</h3>
+        <p class="pdesc">For growing teams running real outreach at volume.</p>
+        <div class="price">$59<span>/mo</span></div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>5 connected inboxes</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>5,000 AI-forged emails / mo</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>Inbox warm-up included</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>Multi-step sequences</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>Reply detection &amp; auto-pause</li>
+        </ul>
+        <button class="btn btn-primary btn-block" data-open-modal data-modal-title="Get started with Foundry" data-modal-sub="Our most popular plan. Share your details and we'll get your team forging in minutes.">Choose Foundry</button>
+      </div>
+
+      <div class="plan reveal">
+        <h3>Blast Furnace</h3>
+        <p class="pdesc">For agencies and high-volume sales orgs.</p>
+        <div class="price">Custom</div>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>Unlimited inboxes</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>Unlimited AI-forged emails</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>Dedicated deliverability manager</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>SSO, audit logs &amp; SLA</li>
+        </ul>
+        <button class="btn btn-ghost btn-block" data-open-modal data-modal-title="Talk to sales" data-modal-sub="Tell us about your volume and we'll build a Blast Furnace plan around your needs.">Contact sales</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ABOUT + MEET THE CREATOR ===================== -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow"><span class="dot"></span>About us</span>
+      <h2>We're rebuilding outreach from the molten core up.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p class="lead">MailFoundry started with a simple frustration: great salespeople were spending their best hours fighting blank pages and spam filters instead of talking to people.</p>
+        <p>So we built a forge. A place where a rough idea goes in one end and a polished, personalized, deliverable email comes out the other — in seconds. We obsess over the unglamorous stuff (warm-up, reputation, reply detection) because that's what separates outreach that works from outreach that gets buried.</p>
+        <p>We're a small, independent team based in Noida, India, building in the open and shipping fast. Our promise is boring on purpose: software that respects the human on both ends of the email.</p>
+        <div class="value-row">
+          <div class="v"><b>2024</b><span>founded</span></div>
+          <div class="v"><b>4,000+</b><span>emails forged daily</span></div>
+          <div class="v"><b>1</b><span>obsession: replies</span></div>
+        </div>
+      </div>
+
+      <!-- Meet the creator -->
+      <div class="founder-card reveal" id="creator">
+        <span class="eyebrow" style="margin-bottom:18px"><span class="dot"></span>Meet the creator</span>
+        <div class="founder-top">
+          <div class="avatar">PK</div>
+          <div>
+            <h3>Pintu Kumar</h3>
+            <div class="role">Founder &amp; CEO</div>
+          </div>
+        </div>
+        <p class="founder-bio">Pintu Kumar is the founder and CEO of MailFoundry, on a mission to make great outreach effortless for every growing team. Before MailFoundry, Pintu spent nearly a decade in sales and growth roles, where he watched talented reps burn entire afternoons rewriting the same cold emails and chasing replies that never came. He became convinced the problem wasn't effort — it was tooling. In 2024, working out of his apartment in Noida, he began prototyping an AI engine that could draft, personalize and optimize outreach the way a seasoned copywriter would, but in seconds instead of hours. That prototype became MailFoundry. Pintu is a self-taught engineer with a background in computer applications, and he still writes code alongside the team most mornings. He believes deliverability and authenticity matter far more than raw volume, and he's stubborn about building software that respects the people on both ends of an email. When he isn't shipping features or reading customer feedback, you'll find him mentoring first-time founders in India's startup community, tinkering with home-lab hardware, and hunting for the perfect cup of filter coffee.</p>
+        <div class="founder-links">
+          <a href="mailto:pintu@mailfoundry.in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>pintu@mailfoundry.in</a>
+          <a href="tel:+919359251973"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>+91 93592 51973</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <span class="eyebrow"><span class="dot"></span>Contact us</span>
+        <h2>Let's talk outreach.</h2>
+        <p>Questions, demos, partnerships — drop us a line and we'll get back to you fast.</p>
+        <div class="contact-list">
+          <div class="ci">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+            <div><b>Email</b><span>pintu@mailfoundry.in</span></div>
+          </div>
+          <div class="ci">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg></div>
+            <div><b>Phone</b><span>+91 93592 51973</span></div>
+          </div>
+          <div class="ci">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><b>Office</b><span>House No. B-114, Block B, Sector 50,<br />Noida, Uttar Pradesh 201301, India</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lead-form reveal">
+        <form novalidate>
+          <div class="row">
+            <div class="field">
+              <label for="c-name">Full name</label>
+              <input id="c-name" type="text" required placeholder="Jane Doe" />
+            </div>
+            <div class="field">
+              <label for="c-email">Work email</label>
+              <input id="c-email" type="email" required placeholder="jane@company.com" />
+            </div>
+          </div>
+          <div class="row">
+            <div class="field">
+              <label for="c-company">Company</label>
+              <input id="c-company" type="text" placeholder="Acme Corp" />
+            </div>
+            <div class="field">
+              <label for="c-phone">Phone (optional)</label>
+              <input id="c-phone" type="tel" placeholder="+1 555 000 1234" />
+            </div>
+          </div>
+          <div class="field">
+            <label for="c-team">Team size</label>
+            <select id="c-team">
+              <option>Just me</option>
+              <option>2–10</option>
+              <option>11–50</option>
+              <option>51–200</option>
+              <option>200+</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="c-msg">How can we help?</label>
+            <textarea id="c-msg" placeholder="I'd love a demo for my sales team…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Send message</button>
+        </form>
+        <div class="form-success">
+          <div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></div>
+          <h3>We'll inform you 🔥</h3>
+          <p>Thanks for reaching out! Our team will be in touch at the email you provided shortly.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#home" class="brand"><img src="favicon.svg" alt="MailFoundry logo" /><span>Mail<b>Foundry</b></span></a>
+        <p>The AI outreach platform that forges cold emails worth replying to.</p>
+        <div class="socials">
+          <a href="https://www.producthunt.com/posts/mailfoundry" target="_blank" rel="noopener" aria-label="Product Hunt"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.6 5H8v14h2.8v-4.2h2.8a4.9 4.9 0 0 0 0-9.8Zm0 7H10.8V7.8h2.8a2.1 2.1 0 0 1 0 4.2Z"/><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+          <a href="#" aria-label="X / Twitter"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.2 3h3.3l-7.2 8.2L23 21h-6.6l-5.2-6.8L5.3 21H2l7.7-8.8L1.5 3h6.8l4.7 6.2L18.2 3Zm-1.2 16h1.8L7.1 4.9H5.2L17 19Z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.4 8.65 21 11 21 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21H9V9Z"/></svg></a>
+          <a href="mailto:pintu@mailfoundry.in" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Product</h4>
+        <a href="#features">Features</a>
+        <a href="#demo">Live demo</a>
+        <a href="#pricing">Pricing</a>
+        <a href="https://www.producthunt.com/posts/mailfoundry" target="_blank" rel="noopener">Product Hunt</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="#about">About us</a>
+        <a href="#creator">Meet the creator</a>
+        <a href="#contact">Contact us</a>
+        <a href="#" data-open-modal data-modal-title="Request a demo" data-modal-sub="Tell us a little about your team and we'll set you up with a personalized walkthrough.">Request a demo</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal &amp; contact</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <span class="ftxt">pintu@mailfoundry.in</span>
+        <span class="ftxt">+91 93592 51973</span>
+        <span class="ftxt">B-114, Block B, Sector 50,<br />Noida, UP 201301, India</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 MailFoundry. All rights reserved.</span>
+      <span class="made">Forged with <span style="color:var(--ember-500)">▲</span> in Noida, India <span class="flag">🇮🇳</span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- ===================== LEAD MODAL ===================== -->
+<div class="modal-overlay" id="leadModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <span class="eyebrow"><span class="dot"></span>MailFoundry</span>
+    <h2 id="modalTitle">Request a demo</h2>
+    <p class="msub" id="modalSub">Tell us a little about your team and we'll set you up with a personalized walkthrough.</p>
+    <div class="lead-form" style="background:none;border:none;padding:0">
+      <form novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="m-name">Full name</label>
+            <input id="m-name" type="text" required placeholder="Jane Doe" />
+          </div>
+          <div class="field">
+            <label for="m-email">Work email</label>
+            <input id="m-email" type="email" required placeholder="jane@company.com" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="m-company">Company</label>
+          <input id="m-company" type="text" placeholder="Acme Corp" />
+        </div>
+        <div class="row">
+          <div class="field">
+            <label for="m-phone">Phone (optional)</label>
+            <input id="m-phone" type="tel" placeholder="+1 555 000 1234" />
+          </div>
+          <div class="field">
+            <label for="m-team">Team size</label>
+            <select id="m-team">
+              <option>Just me</option>
+              <option>2–10</option>
+              <option>11–50</option>
+              <option>51–200</option>
+              <option>200+</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="m-msg">Anything we should know?</label>
+          <textarea id="m-msg" placeholder="We run outreach for ~20 reps…"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Submit request</button>
+      </form>
+      <div class="form-success">
+        <div class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M5 13l4 4L19 7"/></svg></div>
+        <h3>We'll inform you 🔥</h3>
+        <p>Thanks! Your request is in. Our team will reach out to you very soon.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
